@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منيو مطعم الرحمن</title>
+    <style>
+        :root { --main-color: #d35400; --bg-color: #fffaf5; }
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; background-color: var(--bg-color); margin: 0; padding: 20px; }
+        h1 { text-align: center; color: var(--main-color); border-bottom: 3px solid var(--main-color); display: inline-block; width: 100%; padding-bottom: 10px; }
+        
+        .category-title { background: var(--main-color); color: white; padding: 10px; border-radius: 8px; margin-top: 30px; }
+        
+        .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 15px; margin-top: 15px; }
+        
+        .item { background: white; padding: 15px; border-radius: 10px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); border-right: 5px solid var(--main-color); transition: 0.3s; }
+        .item:hover { transform: scale(1.03); background: #fff5eb; }
+        
+        .item-name { font-weight: bold; font-size: 1.1em; color: #333; }
+        .item-price { color: #27ae60; font-weight: bold; font-size: 1.2em; }
+        
+        .back-home { display: block; width: fit-content; margin: 30px auto; padding: 12px 25px; background: var(--main-color); color: white; text-decoration: none; border-radius: 25px; font-weight: bold; }
+        .back-home:hover { opacity: 0.8; }
+    </style>
+</head>
+<body>
+
+    <h1>📖 منيو مطعم الرحمن</h1>
+
+    <!-- قسم السندوتشات -->
+    <h2 class="category-title">🥪 السندوتشات</h2>
+    <div class="menu-grid">
+        <div class="item"><span class="item-name">ساندوتش كفتة مشوية</span> <span class="item-price">45 ج.م</span></div>
+        <div class="item"><span class="item-name">ساندوتش حواوشي فحم</span> <span class="item-price">40 ج.م</span></div>
+        <div class="item"><span class="item-name">ساندوتش كبدة إسكندراني</span> <span class="item-price">35 ج.م</span></div>
+        <div class="item"><span class="item-name">ساندوتش طرب</span> <span class="item-price">55 ج.م</span></div>
+    </div>
+
+    <!-- قسم الأطباق الرئيسية -->
+    <h2 class="category-title">🍽️ الأطباق الرئيسية</h2>
+    <div class="menu-grid">
+        <div class="item"><span class="item-name">وجبة ربع فرخة + أرز + سلطة</span> <span class="item-price">85 ج.م</span></div>
+        <div class="item"><span class="item-name">طاجن لحم بالبصل</span> <span class="item-price">160 ج.م</span></div>
+        <div class="item"><span class="item-name">فتة كوارع سادة</span> <span class="item-price">110 ج.م</span></div>
+        <div class="item"><span class="item-name">نصف فرخة مشوية</span> <span class="item-price">125 ج.م</span></div>
+    </div>
+
+    <!-- قسم الصواني -->
+    <h2 class="category-title">🥘 الصواني (للعائلات)</h2>
+    <div class="menu-grid">
+        <div class="item"><span class="item-name">صينية "الرحمن" (مشويات مشكلة)</span> <span class="item-price">450 ج.م</span></div>
+        <div class="item"><span class="item-name">صينية الوحش (نصف تيس + أرز)</span> <span class="item-price">850 ج.م</span></div>
+    </div>
+
+    <a href="index.html" class="back-home">⬅ العودة للرئيسية</a>
+
+</body>
+</html>
